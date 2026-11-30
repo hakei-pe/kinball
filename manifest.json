@@ -1,0 +1,16 @@
+{
+  "name": "킨볼 점수판",
+  "short_name": "킨볼 점수판",
+  "description": "실수 버튼 하나로 나머지 두 팀에 1점씩 올라가는 3팀 킨볼 수업용 점수판",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15171c",
+  "theme_color": "#15171c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
