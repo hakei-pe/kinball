@@ -18,11 +18,11 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
 });
 
-// 활성화: 버전이 다른 예전 저장본 삭제
+// 활성화: 이 앱의 예전 버전 저장본만 삭제 (같은 주소의 다른 앱 저장본은 건드리지 않음)
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))
+      Promise.all(keys.filter((k) => k.startsWith('kinball-') && k !== CACHE).map((k) => caches.delete(k)))
     )
   );
   self.clients.claim();
